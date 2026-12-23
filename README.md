@@ -2,7 +2,7 @@
 
 Edit the Windows hosts file safely — turn entries on and off, spot conflicts, with automatic backups.
 
-<p align="center"><img src="docs/screenshot.png" alt="Hosts Editor" width="720"></p>
+<p align="center"><img src="docs/screenshot.png" alt="Hosts Editor" width="860"></p>
 
 ## Features
 
