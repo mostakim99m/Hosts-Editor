@@ -23,7 +23,7 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Hosts Editor")]
 [assembly: AssemblyProduct("Hosts Editor")]
 [assembly: AssemblyCompany("Mostakim Alam")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 namespace HostsEditor
 {
@@ -161,7 +161,7 @@ namespace HostsEditor
             Get<Button>("BackupsBtn").Click += delegate { OpenBackups(); };
 
             // About
-            Get<TextBlock>("AboutVersion").Text = "Version " + Assembly.GetExecutingAssembly().GetName().Version.ToString(3);
+            Get<TextBlock>("AboutVersion").Text = "Version " + Assembly.GetExecutingAssembly().GetName().Version.ToString(2);
             using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream("app.ico"))
                 Get<Image>("AboutIcon").Source = BitmapDecoder.Create(s, BitmapCreateOptions.None, BitmapCacheOption.OnLoad)
                     .Frames.OrderByDescending(f => f.PixelWidth).First();
